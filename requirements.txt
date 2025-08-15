@@ -1,0 +1,35 @@
+# Requisitos para el convertidor Multi-Formato a EPUB
+# Dependencias de Python para funcionalidades adicionales
+
+# Para mejor manejo de archivos y codificación
+chardet>=4.0.0
+python-magic>=0.4.27
+
+# Para procesamiento de texto y HTML
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+html5lib>=1.1
+
+# Para manejo de metadatos
+python-dateutil>=2.8.2
+
+# Para logging avanzado
+colorlog>=6.7.0
+
+# Para validación de archivos
+filetype>=1.2.0
+
+# Para manejo de archivos comprimidos
+patool>=1.12
+
+# Para interfaz de usuario mejorada (opcional)
+click>=8.1.0
+rich>=13.0.0
+
+# Para testing (desarrollo)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Para empaquetado (desarrollo)
+setuptools>=65.0.0
+wheel>=0.38.0
